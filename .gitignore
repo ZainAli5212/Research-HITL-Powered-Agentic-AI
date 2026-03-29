@@ -1,0 +1,16 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+Project4_Research_Agent_Pro_HITL.pdf
+.env
+
+research-session.db
+research-session.db-wal
+research-session.db-shm
